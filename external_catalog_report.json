@@ -1,18 +1,18 @@
 {
   "version": 3,
-  "candidates": 395,
-  "accepted_movies": 3,
+  "candidates": 399,
+  "accepted_movies": 5,
   "accepted_series_candidates": 0,
-  "persian_movies": 0,
-  "french_movies": 3,
+  "persian_movies": 1,
+  "french_movies": 4,
   "persian_series_candidates": 0,
   "french_series_candidates": 0,
   "counts": {
     "search_results": 400,
-    "license_not_eligible": 231,
-    "excluded_non_entertainment": 8,
-    "language_unverified": 153,
-    "movies": 3
+    "license_not_eligible": 234,
+    "language_unverified": 156,
+    "movies": 5,
+    "excluded_non_entertainment": 4
   },
   "note": "Metadata-based language and series classification only; dubbing, rights, playable links and episodes NOT independently verified. Do not distribute without review."
 }
